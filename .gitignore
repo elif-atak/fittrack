@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+# Firebase configuration
+.env
+.env.*
+!.env.example
+
+# Sensitive files
+serviceAccountKey.json
+firebase-adminsdk-*.json
