@@ -25,7 +25,8 @@
       ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "single"
     },
     "plugins": [
       "expo-router",
@@ -40,10 +41,13 @@
       [
         "expo-sensors",
         {
-          "motionPermission":"FitTrack hareket verilerinize erişmek istiyor."
+          "motionPermission": "FitTrack hareket verilerinize erişmek istiyor."
         }
       ],
       "expo-notifications"
-    ]
+    ],
+    "experiments": {
+      "baseUrl": "/fittrack"
+    }
   }
 }
